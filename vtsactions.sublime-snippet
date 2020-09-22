@@ -1,0 +1,11 @@
+<snippet>
+	<content><![CDATA[
+@action $1(payload): void {
+	// do action here
+	// this.mutation(payload);
+}
+]]></content>
+<tabTrigger>vtsactions</tabTrigger>
+	<!-- Optional: Set a scope to limit where the snippet will trigger -->
+	<!-- <scope>source.vue</scope> -->
+</snippet>
